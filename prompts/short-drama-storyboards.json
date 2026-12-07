@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-07",
+  "source": "https://storyqz.com",
+  "storyboards": [
+    {
+      "id": "vertical-revenge-boardroom",
+      "title": "Vertical Revenge Micro-Drama: Boardroom Betrayal",
+      "aspect_ratio": "9:16",
+      "recommended_image_model": "Nano Banana 2.1",
+      "recommended_video_models": ["Seedance 2.5", "Kling 4.0"],
+      "character_lock": "Elena Vance, 28-year-old East Asian woman, sleek low bun, tailored charcoal blazer with silver lapel pin, calm piercing eyes.",
+      "shots": [
+        {
+          "shot": 1,
+          "duration_sec": 4,
+          "framing": "Medium Close-Up, 85mm",
+          "camera_move": "Slow push-in",
+          "prompt": "Elena Vance, 28-year-old East Asian woman in tailored charcoal blazer with silver lapel pin, stands at the glass doors of a rain-streaked skyscraper boardroom, cold steel-blue daylight, subtle confident smirk as she opens the door.",
+          "audio_cue": "Soft rain outside glass; sharp click of heavy glass door latch."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 4,
+          "framing": "Over-the-Shoulder Wide, 35mm",
+          "camera_move": "Steady dolly forward",
+          "prompt": "Over Elena's charcoal blazer shoulder looking into a luxury boardroom; six shocked executives freeze around a black marble table as a glowing red equity chart fills the wall display, dramatic overhead rim light.",
+          "audio_cue": "Sudden silence; chair scrapes lightly on stone floor."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 5,
+          "framing": "Extreme Close-Up, 100mm",
+          "camera_move": "Locked tripod",
+          "prompt": "Elena places a matte black USB drive onto the polished marble table and slides it forward with two fingers; sharp reflection on the dark surface, cool corporate lighting.",
+          "audio_cue": "Dialogue (Elena): 'You signed the merger without reading page forty-two.'"
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk-noir-ambush",
+      "title": "Cyberpunk Rain Noir Thriller: Memory Broker",
+      "aspect_ratio": "16:9",
+      "recommended_image_model": "Seedream 5.5",
+      "recommended_video_models": ["MAGI-2", "Veo 3.1"],
+      "character_lock": "Kai Mercer, 34-year-old detective, weathered rain-soaked trench coat, faint cyan scar under left eye, holding a glowing amber memory vial.",
+      "shots": [
+        {
+          "shot": 1,
+          "duration_sec": 5,
+          "framing": "Wide Establishing, 28mm anamorphic",
+          "camera_move": "Slow crane down",
+          "prompt": "Neo-Kowloon wet alleyway at midnight, heavy rain bouncing off neon kanji puddles, magenta and cyan volumetric fog, lone figure Kai Mercer in weathered trench coat walking toward a flickering noodle stall.",
+          "audio_cue": "Heavy downpour, distant hover-train hum, buzzing neon transformer."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 4,
+          "framing": "Close-Up, 50mm",
+          "camera_move": "Subtle handheld breathe",
+          "prompt": "Kai Mercer with faint cyan scar under left eye lifts a glowing amber glass memory vial to inspect it; warm amber glow illuminates rain droplets on his cheek against deep cyan alley shadows.",
+          "audio_cue": "Soft electronic chime from vial; footsteps splashing behind him."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 5,
+          "framing": "Medium Shot, 35mm",
+          "camera_move": "Rapid 180-degree whip pan",
+          "prompt": "Kai spins sharply as two chrome-masked couriers drop from an overhead fire escape into splashing neon puddles, water spray backlit by pink street signage, cinematic film grain.",
+          "audio_cue": "Metallic impact on wet asphalt; tense synth bass swell."
+        }
+      ]
+    },
+    {
+      "id": "anime-isekai-awakening",
+      "title": "Anime Isekai Opening: Shattered Guild Seal",
+      "aspect_ratio": "16:9",
+      "recommended_image_model": "Qwen Image 3.0",
+      "recommended_video_models": ["HappyHorse 1.1", "Seedance 2.5"],
+      "character_lock": "Sora, 17-year-old anime swordsman with messy cobalt hair, tattered white scarf, cracked silver gauntlet on right hand, cel-shaded theatrical anime style.",
+      "shots": [
+        {
+          "shot": 1,
+          "duration_sec": 4,
+          "framing": "Low-Angle Medium Shot",
+          "camera_move": "Fast upward tilt",
+          "prompt": "Theatrical 2D cel-shaded anime style; Sora with messy cobalt hair and tattered white scarf stands inside an ancient stone guild hall as golden runes fracture across the floor around his boots, swirling dust embers.",
+          "audio_cue": "Deep resonant bell toll; crackling arcane energy."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 4,
+          "framing": "Dynamic Impact Close-Up",
+          "camera_move": "Crash zoom with speed lines",
+          "prompt": "Theatrical anime close-up of Sora's cracked silver gauntlet igniting with blinding azure flame, cobalt hair whipping upward in wind blast, crisp ink linework and volumetric bloom.",
+          "audio_cue": "Explosive whoosh; orchestral strings enter."
+        }
+      ]
+    },
+    {
+      "id": "luxury-fragrance-commercial",
+      "title": "High-Conversion E-Commerce Film: Nocturne Glass Fragrance",
+      "aspect_ratio": "9:16",
+      "recommended_image_model": "GPT Image 2",
+      "recommended_video_models": ["Veo 3.1", "Kling 4.0"],
+      "character_lock": "Minimalist fluted obsidian perfume bottle with brushed gold cap and crisp embossed label reading 'NOCTURNE 09'.",
+      "shots": [
+        {
+          "shot": 1,
+          "duration_sec": 4,
+          "framing": "Macro Tabletop, 100mm",
+          "camera_move": "Ultra-slow orbital arc",
+          "prompt": "Macro commercial shot of a fluted obsidian perfume bottle labeled 'NOCTURNE 09' resting on wet black volcanic slate, single gold water droplet rolling down the glass edge, dramatic studio rim light.",
+          "audio_cue": "Crisp single water drop echo; warm minimalist cello note."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 4,
+          "framing": "High-Speed Mist Shot, 85mm",
+          "camera_move": "Slow-motion pull back",
+          "prompt": "Slow-motion burst of fine golden-lit fragrance mist spraying from the brushed gold cap of the 'NOCTURNE 09' obsidian bottle against velvety midnight shadows, sparkling micro-droplets in bokeh.",
+          "audio_cue": "Silky atomizer spray hiss; gentle piano chord resolution."
+        }
+      ]
+    },
+    {
+      "id": "romantic-rain-cliffhanger",
+      "title": "Romantic Train Platform Farewell (9:16)",
+      "aspect_ratio": "9:16",
+      "recommended_image_model": "Seedream 5.5",
+      "recommended_video_models": ["Kling 4.0", "MAGI-2"],
+      "character_lock": "Clara, 25-year-old woman in camel wool coat holding a folded yellow paper crane; warm tungsten station lamps against twilight blue rain.",
+      "shots": [
+        {
+          "shot": 1,
+          "duration_sec": 5,
+          "framing": "Medium Close-Up, 85mm",
+          "camera_move": "Gentle lateral track",
+          "prompt": "Clara in camel wool coat stands on a mist-filled train platform at twilight, warm golden station lights reflecting in her damp eyes as a commuter train glides past behind her in soft motion blur.",
+          "audio_cue": "Distant train brakes hissing; soft acoustic guitar arpeggio."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 4,
+          "framing": "Insert Close-Up, 50mm",
+          "camera_move": "Slow tilt up to face",
+          "prompt": "Clara uncurls her fingers to reveal a small folded yellow paper crane, then looks up sharply in surprise as warm headlight beams sweep across her face.",
+          "audio_cue": "Footsteps running down wet platform; music cuts to quiet breath."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+model_name,category,best_short_drama_roles,recommended_aspect_ratios,native_audio,keyframe_workflow,reference_url
+MAGI-2,video,Cinematic narrative continuity; dramatic lighting; realistic camera blocking,16:9;9:16,Timeline dubbing,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models/magi-2
+Seedance 2.5,video,Vertical micro-drama pacing; multi-subject choreography; smooth motion,9:16;16:9,Channel-dependent,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models/seedance-2-5
+Kling 4.0,video,Action physics; cloth and water dynamics; expressive facial close-ups,16:9;9:16,Supported,Image-to-Video & Text-to-Video,https://storyqz.com/compare/kling-4-0-vs-magi-2
+Veo 3.1,video,Photorealistic establishing shots; natural lighting; synced environmental audio,16:9;9:16,Native audio,Image-to-Video & Text-to-Video,https://storyqz.com/compare/gemini-omni-vs-veo-3-1
+Gemini Omni Video,video,Multimodal reference-guided storytelling; tight prompt adherence,16:9;9:16,Native audio,Multimodal Reference-to-Video,https://storyqz.com/ai-models/gemini-omni-video
+Grok Imagine,video_and_image,Fast concept iteration; stylized sci-fi and surreal social hooks,9:16;16:9,Timeline dubbing,Text-to-Video & Image-to-Video,https://storyqz.com/ai-models/grok-imagine
+Wan 2.7,video,Cost-efficient B-roll; atmospheric transitions; stylized drama scenes,16:9;9:16,Timeline dubbing,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models
+HappyHorse 1.1,video,Stylized anime character motion; punchy short-form comedy cuts,9:16;16:9,Timeline dubbing,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models/happyhorse-1-1
+Nano Banana 2.1,image,Consistent character turnaround sheets; crisp keyframe stills,9:16;16:9;1:1,N/A,Character Lock & Keyframes,https://storyqz.com/ai-models/nano-banana-2-1
+Seedream 5.5,image,Editorial portrait keyframes; dramatic posters; clean typography,9:16;16:9;3:4,N/A,Hero Keyframes & Posters,https://storyqz.com/ai-models/seedream-5-5
+GPT Image 2,image,Strict multi-object layout; readable signs and product packaging,1:1;9:16;16:9,N/A,Props & Commercial Keyframes,https://storyqz.com/ai-models/gpt-image-2
+Qwen Image 3.0,image,Bilingual EN/ZH poster text; high-detail anime and stylized stills,9:16;16:9;3:4,N/A,Anime & Bilingual Posters,https://storyqz.com/ai-models/qwen-image-3-0
