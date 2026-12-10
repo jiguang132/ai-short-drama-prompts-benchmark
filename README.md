@@ -21,7 +21,9 @@ This repository collects reusable multi-shot storyboard templates (`prompts/shor
 
 | Model | Type | Best Shot Roles in Short Dramas | Native Audio / Lip Sync | Reference Guide |
 | :--- | :--- | :--- | :--- | :--- |
-| **MAGI-2** | Video | Cinematic narrative continuity, dramatic lighting, realistic camera blocking | Paired via timeline / dubbing | [MAGI-2 Guide](https://storyqz.com/ai-models/magi-2) |
+| **HappyWan (Wan 4.0)** | Video | **2–45s continuous single-pass scenes**, up to **70 multimodal references** (50 images + 10 videos + 10 audio), 480p/720p/1080p | Native audio (same price on/off) | [HappyWan Guide](https://storyqz.com/ai-models/happywan) · [vs Seedance 2.5](https://storyqz.com/compare/happywan-vs-seedance-2-5) |
+| **Doubao-Seed-Audio-1.5** | Audio | **6-min multi-voice audio dramas**, video-to-audio Foley, **30-language video dubbing (~$0.72/min)** & **prompt 6-stem separation** | Native speech + SFX + score + SRT | [Seed Audio 1.5 Guide](https://storyqz.com/ai-models/seed-audio-1-5) · [vs ElevenLabs](https://storyqz.com/compare/seed-audio-1-5-vs-elevenlabs) |
+| **MAGI-2** | Video | Cinematic narrative continuity (4–30s 1080p), dramatic lighting, realistic camera blocking | Native audio (same price on/off) | [MAGI-2 Guide](https://storyqz.com/ai-models/magi-2) |
 | **Seedance 2.5** | Video | Smooth multi-subject choreography, vertical 9:16 micro-drama pacing, dynamic motion | Supported (channel-dependent) | [Seedance 2.5 Guide](https://storyqz.com/ai-models/seedance-2-5) |
 | **Kling 4.0** | Video | Action sequences, cloth/water physics, expressive facial acting in close-ups | Supported | [Kling 4.0 vs MAGI-2](https://storyqz.com/compare/kling-4-0-vs-magi-2) |
 | **Veo 3.1** | Video | Photorealistic establishing shots, natural environmental lighting, synced ambiance | Native audio | [Gemini Omni vs Veo 3.1](https://storyqz.com/compare/gemini-omni-vs-veo-3-1) |
@@ -29,6 +31,8 @@ This repository collects reusable multi-shot storyboard templates (`prompts/shor
 | **Grok Imagine** | Video / Image | Fast concept iteration, stylized surreal/sci-fi sequences, punchy social hooks | Paired | [Grok Imagine vs Seedance 2.5](https://storyqz.com/compare/grok-imagine-vs-seedance-2-5) |
 | **Wan 2.7** | Video | Cost-efficient B-roll, atmospheric transitions, stylized Asian drama aesthetics | Paired | [AI Models Catalog](https://storyqz.com/ai-models) |
 | **HappyHorse 1.1** | Video | High-energy stylized character motion, punchy short-form comedy & anime | Paired | [HappyHorse 1.1 Guide](https://storyqz.com/ai-models/happyhorse-1-1) |
+| **Nano Banana 3** | Image | 1K–8K production keyframes, 14-image character lock, 14 ratios (incl. 8:1 / 1:8 strips), surgical edits | — | [Nano Banana 3 Online](https://storyqz.com/ai-models/nano-banana-3) |
+| **Nano Banana 3 Layer Decomposition** | Image Tool | Single-pass split of any PNG/JPG into clean inpainted background + separate transparent RGBA PNG layers (1K–8K) | — | [Layer Decomposition](https://storyqz.com/ai-models/nano-banana-3-layer-decomposition) |
 | **Nano Banana 2.1** | Image | Consistent character turnaround sheets, crisp first-frame keyframes | — | [Nano Banana 2.1 Guide](https://storyqz.com/ai-models/nano-banana-2-1) |
 | **Seedream 5.5** | Image | Editorial portrait keyframes, dramatic poster frames, typography-aware stills | — | [Seedream 5.5 vs Nano Banana 2.1](https://storyqz.com/compare/seedream-5-5-vs-nano-banana-2-1) |
 | **GPT Image 2** | Image | Strict compositional layout, multi-object props, readable on-screen signs/text | — | [GPT Image 2 Guide](https://storyqz.com/ai-models/gpt-image-2) |
@@ -85,7 +89,7 @@ Want to test these exact storyboards without juggling 6 separate subscriptions?
 
 - **Online Studio**: [Story AI by StoryQZ (`storyqz.com`)](https://storyqz.com) — AI agent turns one line, a script, a song, or a reference video into a full storyboard canvas + AI Editing Desk with 140+ voices, lip sync, and Suno music.
 - **Free Tier**: 30 sign-up credits, access to all models, commercial use, **no watermark**, and automatic credit refunds on failed generations ([Pricing](https://storyqz.com/pricing)).
-- **Key Workflows**: [AI Short Drama Generator](https://storyqz.com/ai-short-drama-generator) · [AI Models Directory](https://storyqz.com/ai-models) · [Short Drama Cost Guide](https://storyqz.com/guides/ai-short-drama-cost)
+- **Key Workflows**: [Nano Banana 3 (8K & 14 Refs)](https://storyqz.com/ai-models/nano-banana-3) · [Nano Banana 3 Layer Decomposition](https://storyqz.com/ai-models/nano-banana-3-layer-decomposition) · [Free Nano Banana 3 Cost Calculator](https://storyqz.com/tools/nano-banana-3-prompt-and-cost-calculator) · [HappyWan 45s AI Video](https://storyqz.com/ai-models/happywan) · [Doubao-Seed-Audio-1.5](https://storyqz.com/ai-models/seed-audio-1-5) · [30-Language AI Video Translator](https://storyqz.com/ai-video-translator)
 
 ---
 
