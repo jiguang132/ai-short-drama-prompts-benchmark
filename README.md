@@ -1,104 +1,112 @@
-# AI Short Drama Prompts & 2026 Multi-Model Video Benchmark
+# AI Short Drama Prompts & December 2026 Multi-Model Video Benchmark
 
-A curated, open-source prompt library, multi-shot storyboard dataset, and practical model-routing guide for producing **AI short dramas, vertical micro-series (9:16), anime shorts, music videos, and product films**.
+An open-source prompt library, reproducible multi-model pricing dataset, and practical shot-routing benchmark for **AI short dramas, vertical micro-series (9:16), anime shorts, music videos, and commercial films**.
 
 Maintained by the team behind **[Story AI by StoryQZ](https://storyqz.com)** (online multi-model AI short drama & film studio — not affiliated with story.com or Fullstory's StoryAI).
 
----
-
-## Why This Repo Exists
-
-Most AI video prompt lists only cover single 5-second clips. Real short dramas require:
-1. **Cross-shot character & costume consistency** across 6–15 cuts
-2. **Model routing per shot** (e.g., dialogue close-ups vs. fast action physics vs. stylized anime transitions)
-3. **Predictable per-episode production cost** and lip-sync/audio alignment
-
-This repository collects reusable multi-shot storyboard templates (`prompts/short-drama-storyboards.json`) and a structured 2026 model capability matrix (`data/models-2026-matrix.csv`) so creators and developers can test prompts side by side.
+> **December 2026 Major Update (`v2026.12.18`)**: Added live verified specs & exact credit/USD pricing benchmarks for **PixVerse V7 (60s · 2K · 40 refs)**, **Kling 4.5 Preview (45s · 480p Draft & 1080p)**, and **Meta Muse Video 2.0 (\$0.015/sec · 30s audio)**, plus our **6-test Nano Banana 3 8K & 0.56% pixel-drift benchmark** and a zero-dependency Python cost estimator CLI.
 
 ---
 
-## 2026 AI Video & Image Model Routing Matrix
+## December 2026 Headline Video Model Showdown (30s–60s Audio-Native)
+
+All numbers below are verified against live production billing in December 2026 (at the standard \$5 = 1,000 credits pack rate, i.e. \$0.005/credit):
+
+| Model | Maker | Max Single-Pass | Max Resolution | Multimodal Refs | Lowest 5s Cost | 30s / Max Cost | Key Advantage | Interactive Guide |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **PixVerse V7** | PixVerse | **60s** (3–60s) | **Native 2K** (480p–2K) | **30 img + 5 vid + 5 aud** | 36 cr / \$0.18 (480p) · 71 cr / \$0.36 (720p) · 142 cr / \$0.71 (1080p) · 267 cr / \$1.34 (2K) | 60s: 432 cr (480p) / 3,204 cr (2K) | **Longest continuous clip (60s), native 2K, and 0-surcharge reference videos on Low-cost Channel** | [PixVerse V7 Online](https://storyqz.com/ai-models/pixverse-v7) · [60s Pricing Guide](https://storyqz.com/guides/pixverse-v7-pricing-and-60s-reference-guide) |
+| **Kling 4.5 Preview** | Kuaishou | **45s** (3–45s) | **1080p** (+ 480p Draft) | First + Last Frame (2 img, free) | **48 cr / \$0.24** (480p Draft) · **177 cr / \$0.89** (1080p Final) on Full-power 28% Off | 45s: 425 cr (480p) / 1,592 cr (1080p) | **73% cheaper 480p Draft iteration + strict First→Last Frame transitions + always-on audio** | [Kling 4.5 Preview](https://storyqz.com/ai-models/kling-4-5-preview) · [vs PixVerse V7](https://storyqz.com/compare/kling-4-5-preview-vs-pixverse-v7) |
+| **Muse Video 2.0** | Meta | **30s** (4–30s) | **720p** | **1–10 ref images** (≤11 MB, free) | **15 cr / \$0.075** (flat **3 cr/s ≈ \$0.015/s**) | **30s: 90 cr (\$0.45!)** | **Lowest audio-native price floor; 30 free sign-up credits make two 5s clips free** | [Muse Video 2.0 Online](https://storyqz.com/ai-models/muse-video-2) · [Free Online Guide](https://storyqz.com/guides/how-to-use-muse-video-2-free-online) |
+| **HappyWan (Wan 4.0)** | Alibaba | **45s** (2–45s) | **1080p** (480p/720p/1080p) | **70 total** (50 img + 10 vid + 10 aud) | 54 cr (480p) · 720p Full-power 47% Off (15s = 193 cr) | 45s: 483 cr (480p) | **Highest multimodal reference ceiling (70 inputs) + 47% Off 720p efficiency** | [HappyWan Online](https://storyqz.com/ai-models/happywan) · [vs PixVerse V7](https://storyqz.com/compare/pixverse-v7-vs-happywan) |
+| **MAGI-2** | Sand AI | **30s** (4–30s) | **1080p** (fixed) | 10 img + 5 vid + 5 aud | Fixed 1080p + synced dialogue/SFX | Up to 30s 1080p | **Cinematic lighting & dialogue lip-sync blocking on a single 1080p channel** | [MAGI-2 Online](https://storyqz.com/ai-models/magi-2) |
+| **Seedance 2.5** | ByteDance | **30s** (4–30s) | **1080p** | **30 ref images** + vid/aud | Multi-channel (480p–1080p) | Up to 30s 1080p | **Punchy 9:16 vertical short-drama pacing & large cast locking** | [Seedance 2.5 Online](https://storyqz.com/ai-models/seedance-2-5) · [vs Muse 2](https://storyqz.com/compare/muse-video-2-vs-seedance-2-5) |
+
+- Full live comparison table (browser tool, no login): **[Kling 4.5, PixVerse V7 & Muse Video 2.0 Cost Calculator](https://storyqz.com/tools/kling-pixverse-muse-cost-calculator)**
+- Complete 30s–60s decision guide: **[Best Long AI Video Models (30s–60s) Compared](https://storyqz.com/guides/best-long-ai-video-models-60s-comparison)**
+- Raw pricing CSV: [`data/dec2026-video-pricing-benchmark.csv`](./data/dec2026-video-pricing-benchmark.csv)
+
+---
+
+## Verified Nano Banana 3 Six-Test Stress Benchmark (Dec 2026)
+
+We ran a six-part live stress test on **Google Nano Banana 3** (Low-cost Channel: 3 cr 1K, 4 cr 2K, **5 cr ≈ \$0.025 for 4K & 8K**, 14 free ref images) inside Story AI and published every measured output:
+
+| Stress Test | Measured Result | Cost in Story AI | Video Walkthrough |
+| :--- | :--- | :--- | :--- |
+| **1. Surgical Single-Object Swap** (32-can cooler shelf) | **0.56% measured outside pixel drift** (`>20/255` delta outside edit mask) | 4 credits (2K) | [Watch 4-min Stress Test on YouTube](https://www.youtube.com/watch?v=CPPylZXTsnE) |
+| **2. Glass & Chrome Reflection Physics** | Accurate window & curved chrome specular updates during cup swap | 4 credits (2K) | [Nano Banana 3 Benchmark](./benchmarks/nano-banana-3-dec2026.md) |
+| **3. True Transparent Layer Decomposition** | Split perfume still-life into **4 real `2720×1530` RGBA PNG layers** + clean inpainted background | 8 cr/returned layer (2K) | [Layer Decomposition Guide](https://storyqz.com/ai-models/nano-banana-3-layer-decomposition) |
+| **4. One Photo → 4 Locked Camera Angles** | Consistent character & set geometry across 4 distinct angles | 16 credits (4 × 2K) | [Nano Banana 3 Online](https://storyqz.com/ai-models/nano-banana-3) |
+| **5. One Scene → 4 Cinema Relighting Setups** | Daylight / neon noir / golden hour / studio relighting with locked composition | 16 credits (4 × 2K) | [8K Cost Calculator](https://storyqz.com/tools/nano-banana-3-prompt-and-cost-calculator) |
+| **6. 66.6 MP 8K Master → 5 Native 1080p Cutouts** | **`10,880 × 6,120` (66.6 MP)** single 8K frame cropped into 5 native 1080p shots + animated in HappyWan 47% Off | **5 credits (~\$0.025!)** | [Full Benchmark Write-Up](./benchmarks/nano-banana-3-dec2026.md) |
+
+Full reproducible report: [`benchmarks/nano-banana-3-dec2026.md`](./benchmarks/nano-banana-3-dec2026.md)
+
+---
+
+## Full 2026 AI Video, Image & Audio Model Routing Matrix
 
 | Model | Type | Best Shot Roles in Short Dramas | Native Audio / Lip Sync | Reference Guide |
 | :--- | :--- | :--- | :--- | :--- |
-| **HappyWan (Wan 4.0)** | Video | **2–45s continuous single-pass scenes**, up to **70 multimodal references** (50 images + 10 videos + 10 audio), 480p/720p/1080p | Native audio (same price on/off) | [HappyWan Guide](https://storyqz.com/ai-models/happywan) · [vs Seedance 2.5](https://storyqz.com/compare/happywan-vs-seedance-2-5) |
-| **Doubao-Seed-Audio-1.5** | Audio | **6-min multi-voice audio dramas**, video-to-audio Foley, **30-language video dubbing (~$0.72/min)** & **prompt 6-stem separation** | Native speech + SFX + score + SRT | [Seed Audio 1.5 Guide](https://storyqz.com/ai-models/seed-audio-1-5) · [vs ElevenLabs](https://storyqz.com/compare/seed-audio-1-5-vs-elevenlabs) |
-| **MAGI-2** | Video | Cinematic narrative continuity (4–30s 1080p), dramatic lighting, realistic camera blocking | Native audio (same price on/off) | [MAGI-2 Guide](https://storyqz.com/ai-models/magi-2) |
-| **Seedance 2.5** | Video | Smooth multi-subject choreography, vertical 9:16 micro-drama pacing, dynamic motion | Supported (channel-dependent) | [Seedance 2.5 Guide](https://storyqz.com/ai-models/seedance-2-5) |
-| **Kling 4.0** | Video | Action sequences, cloth/water physics, expressive facial acting in close-ups | Supported | [Kling 4.0 vs MAGI-2](https://storyqz.com/compare/kling-4-0-vs-magi-2) |
-| **Veo 3.1** | Video | Photorealistic establishing shots, natural environmental lighting, synced ambiance | Native audio | [Gemini Omni vs Veo 3.1](https://storyqz.com/compare/gemini-omni-vs-veo-3-1) |
-| **Gemini Omni Video** | Video | Multimodal reference-guided storytelling, tight prompt adherence | Native audio | [Gemini Omni Video Guide](https://storyqz.com/ai-models/gemini-omni-video) |
-| **Grok Imagine** | Video / Image | Fast concept iteration, stylized surreal/sci-fi sequences, punchy social hooks | Paired | [Grok Imagine vs Seedance 2.5](https://storyqz.com/compare/grok-imagine-vs-seedance-2-5) |
-| **Wan 2.7** | Video | Cost-efficient B-roll, atmospheric transitions, stylized Asian drama aesthetics | Paired | [AI Models Catalog](https://storyqz.com/ai-models) |
-| **HappyHorse 1.1** | Video | High-energy stylized character motion, punchy short-form comedy & anime | Paired | [HappyHorse 1.1 Guide](https://storyqz.com/ai-models/happyhorse-1-1) |
-| **Nano Banana 3** | Image | 1K–8K production keyframes, 14-image character lock, 14 ratios (incl. 8:1 / 1:8 strips), surgical edits | — | [Nano Banana 3 Online](https://storyqz.com/ai-models/nano-banana-3) |
-| **Nano Banana 3 Layer Decomposition** | Image Tool | Single-pass split of any PNG/JPG into clean inpainted background + separate transparent RGBA PNG layers (1K–8K) | — | [Layer Decomposition](https://storyqz.com/ai-models/nano-banana-3-layer-decomposition) |
-| **Nano Banana 2.1** | Image | Consistent character turnaround sheets, crisp first-frame keyframes | — | [Nano Banana 2.1 Guide](https://storyqz.com/ai-models/nano-banana-2-1) |
-| **Seedream 5.5** | Image | Editorial portrait keyframes, dramatic poster frames, typography-aware stills | — | [Seedream 5.5 vs Nano Banana 2.1](https://storyqz.com/compare/seedream-5-5-vs-nano-banana-2-1) |
-| **GPT Image 2** | Image | Strict compositional layout, multi-object props, readable on-screen signs/text | — | [GPT Image 2 Guide](https://storyqz.com/ai-models/gpt-image-2) |
-| **Qwen Image 3.0** | Image | Bilingual Chinese/English poster text, high-detail stylized & anime keyframes | — | [Qwen Image 3.0 Guide](https://storyqz.com/ai-models/qwen-image-3-0) |
+| **PixVerse V7** | Video | **3–60s continuous**, **native 2K**, 30 img + 5 vid + 5 aud refs, 0-surcharge ref videos on Low-cost | Toggleable (same price) | [PixVerse V7](https://storyqz.com/ai-models/pixverse-v7) · [vs v6](https://storyqz.com/compare/pixverse-v7-vs-pixverse-v6) |
+| **Kling 4.5 Preview** | Video | **3–45s continuous**, 480p Draft → 1080p Final, strict First+Last Frame, 28% Off channel | Always on (0 surcharge) | [Kling 4.5 Preview](https://storyqz.com/ai-models/kling-4-5-preview) · [vs Kling 4.0](https://storyqz.com/compare/kling-4-5-preview-vs-kling-4-0) |
+| **Muse Video 2.0** | Video | **4–30s 720p audio video at 3 cr/s (\$0.015/s)**, 1–10 ref images (≤11 MB free) | Always on (0 surcharge) | [Muse Video 2.0](https://storyqz.com/ai-models/muse-video-2) · [Free Guide](https://storyqz.com/guides/how-to-use-muse-video-2-free-online) |
+| **HappyWan (Wan 4.0)** | Video | **2–45s single-pass**, up to **70 multimodal references**, 480p/720p/1080p | Native audio (same price) | [HappyWan](https://storyqz.com/ai-models/happywan) · [vs Seedance 2.5](https://storyqz.com/compare/happywan-vs-seedance-2-5) |
+| **MAGI-2** | Video | Cinematic narrative continuity (4–30s fixed 1080p), dramatic dialogue & lighting | Native audio (same price) | [MAGI-2](https://storyqz.com/ai-models/magi-2) |
+| **Seedance 2.5** | Video | Multi-subject choreography, vertical 9:16 micro-drama pacing, 30 ref images | Supported | [Seedance 2.5](https://storyqz.com/ai-models/seedance-2-5) |
+| **Kling 4.0** | Video | Multi-reference action sequences (10 img + video refs), cloth/water physics | Supported | [Kling 4.0](https://storyqz.com/ai-models/kling-4-0) · [vs MAGI-2](https://storyqz.com/compare/kling-4-0-vs-magi-2) |
+| **Gemini Omni Video** | Video | Up to 4K reference-guided video generation, editing & extension | Native audio | [Gemini Omni Video](https://storyqz.com/ai-models/gemini-omni-video) |
+| **Grok Imagine Video** | Video / Image | Fast concept iteration, stylized sci-fi sequences, punchy hooks (up to 30s) | Native audio | [Grok Imagine](https://storyqz.com/ai-models/grok-imagine) |
+| **Wan 3.0 & HappyHorse 1.1** | Video | Cost-efficient B-roll, stylized Asian drama & expressive anime motion | Supported | [Wan 3.0](https://storyqz.com/ai-models/wan-3-0) · [HappyHorse 1.1](https://storyqz.com/ai-models/happyhorse-1-1) |
+| **Nano Banana 3** | Image | 1K–8K (66.6 MP for 5 cr), 14 free refs, 14 ratios (incl. 8:1), surgical 0.56% drift edits | — | [Nano Banana 3](https://storyqz.com/ai-models/nano-banana-3) · [Layer Split](https://storyqz.com/ai-models/nano-banana-3-layer-decomposition) |
+| **GPT Image 2.6** | Image | Strict compositional layout, multi-object props, legible signs & packaging | — | [GPT Image 2.6](https://storyqz.com/ai-models/gpt-image-2-6) · [vs Nano Banana 3](https://storyqz.com/compare/nano-banana-3-vs-gpt-image-2-6) |
+| **Midjourney V8.1 & Seedream 5.5** | Image | Painterly atmosphere, editorial portraits, stylized drama posters | — | [Midjourney V8.1](https://storyqz.com/ai-models/midjourney-v8-1) · [Seedream 5.5](https://storyqz.com/ai-models/seedream-5-5) |
+| **Doubao-Seed-Audio-1.5** | Audio | 6-min multi-voice audio dramas, video Foley, **30-lang dubbing (~\$0.72/min)** & 6-stem split | Native speech + SFX + SRT | [Seed Audio 1.5](https://storyqz.com/ai-models/seed-audio-1-5) · [vs ElevenLabs](https://storyqz.com/compare/seed-audio-1-5-vs-elevenlabs) |
 
 Full structured CSV: [`data/models-2026-matrix.csv`](./data/models-2026-matrix.csv)
 
 ---
 
+## Zero-Dependency Python Episode & Clip Cost Estimator
+
+Run our exact December 2026 credit/USD estimator right from your terminal (Python 3.9+, zero third-party packages):
+
+```bash
+# Compare a 10-second 720p clip across Muse Video 2.0, PixVerse V7 (with 15s ref video!), and Kling 4.5 Preview:
+python3 scripts/estimate_episode_cost.py --compare --duration 10 --resolution 720p --ref-video 15
+
+# Price a 6-shot vertical episode using Muse Video 2.0 (3 cr/s) + Nano Banana 3 2K keyframes:
+python3 scripts/estimate_episode_cost.py --model muse-video-2 --duration 5 --shots 6 --keyframes 6
+```
+
+Prefer an interactive browser calculator with zero login? Use **[storyqz.com/tools/kling-pixverse-muse-cost-calculator](https://storyqz.com/tools/kling-pixverse-muse-cost-calculator)**.
+
+---
+
 ## Multi-Shot Storyboard Prompt Framework
 
-To minimize identity drift across shots, every prompt in [`prompts/short-drama-storyboards.json`](./prompts/short-drama-storyboards.json) follows a 5-part locked structure:
+Every prompt in [`prompts/short-drama-storyboards.json`](./prompts/short-drama-storyboards.json) uses a 5-part locked structure to minimize cross-shot identity drift:
 
 ```text
 [CHARACTER LOCK]: Fixed age, hair, wardrobe, and distinctive accessory repeated verbatim in every shot
 [SHOT & LENS]: Framing (ECU / MCU / Wide), focal length (35mm / 85mm), camera move (slow push-in / whip pan / locked tripod)
-[ACTION BEAT]: Single clear physical action lasting 4–5 seconds (avoid packing 3 plot events into 1 clip)
+[ACTION BEAT]: Single clear physical action lasting 4–5 seconds (or timestamped beats for 30–60s single-pass takes)
 [LIGHTING & PALETTE]: Consistent time-of-day and color temperature across the entire scene
-[AUDIO / SUBTITLE CUE]: Spoken line + ambient SFX cue for lip sync and timeline assembly
+[AUDIO / SUBTITLE CUE]: Quoted spoken line + ambient SFX cue continuing to the final frame
 ```
 
-### Included Storyboard Packs (10 Complete Multi-Shot Templates)
-
-1. **Vertical Revenge Micro-Drama (9:16)** — Boardroom betrayal reveal in 6 shots (`Nano Banana 2.1` keyframes + `Seedance 2.5` / `Kling 4.0`)
-2. **Cyberpunk Rain Noir Thriller (16:9)** — Memory-broker alley ambush in 6 shots (`MAGI-2` + `Veo 3.1`)
-3. **Anime Isekai Opening Teaser (16:9)** — Guild hall awakening & portal burst (`Qwen Image 3.0` + `HappyHorse 1.1`)
-4. **Romantic Rain Cliffhanger (9:16)** — Train platform farewell with eye-line match (`Seedream 5.5` + `Kling 4.0`)
-5. **High-Conversion E-Commerce Fragrance Film (9:16)** — Macro glass condensation to lifestyle reveal (`GPT Image 2` + `Veo 3.1`)
-6. **Sci-Fi Orbital Rescue (16:9)** — Helmet HUD reflection & zero-gravity tether grab (`Gemini Omni Video` + `MAGI-2`)
-7. **30-Second Comedy Plot Twist (9:16)** — Job interview expectation vs. reality cut (`Grok Imagine` + `Seedance 2.5`)
-8. **Historical Wuxia Rooftop Duel (16:9)** — Lantern mist & sword silhouette choreography (`Kling 4.0` + `MAGI-2`)
-9. **Indie Synthwave Music Video Loop (16:9)** — Night highway convertible to neon stage (`Grok Imagine` + `Veo 3.1`)
-10. **SaaS / Mobile App Narrative Ad (9:16)** — Relatable founder chaos to one-click workflow payoff (`GPT Image 2` + `Seedance 2.5`)
-
----
-
-## Quick Episode Cost Formula (6-Shot Micro-Episode)
-
-A typical 30-second, 6-shot short drama episode requires:
-- **6 Keyframe Images (1K)** — locks character face, outfit, and lighting before animating
-- **6 Video Clips (4–5s each)** — image-to-video generation using the locked keyframes
-- **Voiceover, Lip Sync & Music** — multi-character dubbing + background score + burned-in captions
-
-Using low-cost channel benchmarks (see the detailed breakdown in [How Much Does an AI Short Drama Cost?](https://storyqz.com/guides/ai-short-drama-cost)):
-- **Storyboard Keyframes**: 6 × 1K stills (e.g., GPT Image 2 / Nano Banana Pro)
-- **Video Clips**: 6 × 4s clips (e.g., Seedance 2.0 Mini / fast channels for drafts, upgrading hero shots to MAGI-2, Seedance 2.5, Kling 4.0, or Veo 3.1)
-- **Tip**: Draft all 6 shots on a fast/low-cost video tier first to validate pacing and lip-sync timing, then only re-render the 2 hero shots on flagship models. This typically cuts episode credit spend by **55%–70%**.
+### Real Monetization & Episode Receipts (Video Case Studies)
+- **[3 Insane Ways to Monetize AI Short Dramas in 2027 (Full Workflow & \$0.99 Receipt)](https://www.youtube.com/watch?v=kVOrQaFXoqE)** — Live 15s luxury perfume brand drama built for \$0.99 inside Story AI.
+- **[I Tested the Craziest Use Cases for Nano Banana 3 (8K for \$0.025!)](https://www.youtube.com/watch?v=CPPylZXTsnE)** — All 6 verified stress tests + HappyWan 47% Off live animation.
 
 ---
 
 ## Try All Models in One Storyboard Canvas
 
-Want to test these exact storyboards without juggling 6 separate subscriptions?
-
-- **Online Studio**: [Story AI by StoryQZ (`storyqz.com`)](https://storyqz.com) — AI agent turns one line, a script, a song, or a reference video into a full storyboard canvas + AI Editing Desk with 140+ voices, lip sync, and Suno music.
-- **Free Tier**: 30 sign-up credits, access to all models, commercial use, **no watermark**, and automatic credit refunds on failed generations ([Pricing](https://storyqz.com/pricing)).
-- **Key Workflows**: [Nano Banana 3 (8K & 14 Refs)](https://storyqz.com/ai-models/nano-banana-3) · [Nano Banana 3 Layer Decomposition](https://storyqz.com/ai-models/nano-banana-3-layer-decomposition) · [Free Nano Banana 3 Cost Calculator](https://storyqz.com/tools/nano-banana-3-prompt-and-cost-calculator) · [HappyWan 45s AI Video](https://storyqz.com/ai-models/happywan) · [Doubao-Seed-Audio-1.5](https://storyqz.com/ai-models/seed-audio-1-5) · [30-Language AI Video Translator](https://storyqz.com/ai-video-translator)
-
----
-
-## Contributing
-
-Pull requests are welcome! To contribute a new storyboard template or model benchmark row:
-1. Follow the 5-part `[CHARACTER LOCK]` schema in `prompts/short-drama-storyboards.json`.
-2. Include exact model version names, aspect ratio (`9:16` or `16:9`), and any observed failure modes (hand distortion, text drift, lip-sync lag).
+- **Online Studio**: **[Story AI by StoryQZ (`storyqz.com`)](https://storyqz.com)** — Turn one line, a script, a song, or a reference video into a complete storyboard + AI Editing Desk with 140+ voices, lip sync, and Suno V6 music.
+- **Free Start**: **30 free sign-up credits** (enough for **two 5s Muse Video 2.0 720p audio videos** OR **six 8K Nano Banana 3 images**), **+50 first-image activation bonus**, commercial rights, **no watermark**, and automatic credit refunds on failed runs ([Pricing](https://storyqz.com/pricing)).
+- **Free Login-Free Tools**: [Kling 4.5 / PixVerse V7 / Muse 2 Calculator](https://storyqz.com/tools/kling-pixverse-muse-cost-calculator) · [Nano Banana 3 8K Calculator](https://storyqz.com/tools/nano-banana-3-prompt-and-cost-calculator) · [AI Video Model Comparison](https://storyqz.com/tools/ai-video-model-comparison) · [Episode Cost Calculator](https://storyqz.com/tools/ai-video-cost-calculator)
 
 ## License
 
-MIT License — free to use, adapt, and commercialize in your own films, apps, and datasets.
+MIT License — free to use, adapt, cite, and commercialize in your own films, benchmarks, and applications.

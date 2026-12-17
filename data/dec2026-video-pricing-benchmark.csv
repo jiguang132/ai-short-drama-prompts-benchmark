@@ -1,0 +1,17 @@
+model,channel,resolution,duration_range_s,credits_5s,usd_5s_pack,credits_10s,usd_10s_pack,credits_max_dur,max_dur_s,ref_video_billing,audio_included,guide_url
+Muse Video 2.0,Low-cost Channel,720p,4-30,15,0.075,30,0.15,90,30,Not supported (1-10 ref images free),Always on (0 surcharge),https://storyqz.com/ai-models/muse-video-2
+PixVerse V7,Low-cost Channel,480p,3-60,36,0.18,72,0.36,432,60,0 extra credits (output seconds only),Toggleable (0 surcharge),https://storyqz.com/ai-models/pixverse-v7
+PixVerse V7,Low-cost Channel,720p,3-60,71,0.355,142,0.71,852,60,0 extra credits (output seconds only),Toggleable (0 surcharge),https://storyqz.com/ai-models/pixverse-v7
+PixVerse V7,Low-cost Channel,1080p,3-60,142,0.71,284,1.42,1704,60,0 extra credits (output seconds only),Toggleable (0 surcharge),https://storyqz.com/ai-models/pixverse-v7
+PixVerse V7,Low-cost Channel,2K,3-60,267,1.335,534,2.67,3204,60,0 extra credits (output seconds only),Toggleable (0 surcharge),https://storyqz.com/ai-models/pixverse-v7
+PixVerse V7,Standard Channel,720p,3-60,89,0.445,178,0.89,1065,60,Billed: output + ref video seconds (max 90s),Toggleable (0 surcharge),https://storyqz.com/guides/pixverse-v7-pricing-and-60s-reference-guide
+PixVerse V7,Standard Channel,2K,3-60,334,1.67,668,3.34,4005,60,Billed: output + ref video seconds (max 90s),Toggleable (0 surcharge),https://storyqz.com/guides/pixverse-v7-pricing-and-60s-reference-guide
+Kling 4.5 Preview,Full-power 28% Off,480p,4-45,48,0.24,95,0.475,425,45,Not supported (First+Last Frame free),Always on (0 surcharge),https://storyqz.com/ai-models/kling-4-5-preview
+Kling 4.5 Preview,Full-power 28% Off,1080p,4-45,177,0.885,354,1.77,1592,45,Not supported (First+Last Frame free),Always on (0 surcharge),https://storyqz.com/ai-models/kling-4-5-preview
+Kling 4.5 Preview,Standard Channel,480p,3-45,55,0.275,110,0.55,495,45,Not supported (First+Last Frame free),Always on (0 surcharge),https://storyqz.com/guides/kling-4-5-preview-pricing-and-draft-workflow
+Kling 4.5 Preview,Standard Channel,1080p,3-45,222,1.11,443,2.215,1992,45,Not supported (First+Last Frame free),Always on (0 surcharge),https://storyqz.com/guides/kling-4-5-preview-pricing-and-draft-workflow
+Kling 4.5 Preview,Low-cost Channel,480p,3-45,67,0.335,133,0.665,596,45,Not supported (First+Last Frame free),Always on (0 surcharge),https://storyqz.com/guides/kling-4-5-preview-pricing-and-draft-workflow
+Kling 4.5 Preview,Low-cost Channel,1080p,3-45,249,1.245,497,2.485,2234,45,Not supported (First+Last Frame free),Always on (0 surcharge),https://storyqz.com/guides/kling-4-5-preview-pricing-and-draft-workflow
+HappyWan (Wan 4.0),Low-cost Channel,480p,2-45,54,0.27,108,0.54,483,45,Billed: output + ref video seconds,Included (0 surcharge),https://storyqz.com/ai-models/happywan
+HappyWan (Wan 4.0),Low-cost Channel,720p,2-45,108,0.54,215,1.075,965,45,Billed: output + ref video seconds,Included (0 surcharge),https://storyqz.com/ai-models/happywan
+HappyWan (Wan 4.0),Low-cost Channel,1080p,2-45,215,1.075,429,2.145,1929,45,Billed: output + ref video seconds,Included (0 surcharge),https://storyqz.com/ai-models/happywan

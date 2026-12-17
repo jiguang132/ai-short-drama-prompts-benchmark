@@ -1,15 +1,20 @@
-model_name,category,best_short_drama_roles,recommended_aspect_ratios,native_audio,keyframe_workflow,reference_url
-MAGI-2,video,Cinematic narrative continuity; dramatic lighting; realistic camera blocking,16:9;9:16,Timeline dubbing,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models/magi-2
-Seedance 2.5,video,Vertical micro-drama pacing; multi-subject choreography; smooth motion,9:16;16:9,Channel-dependent,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models/seedance-2-5
-Kling 4.0,video,Action physics; cloth and water dynamics; expressive facial close-ups,16:9;9:16,Supported,Image-to-Video & Text-to-Video,https://storyqz.com/compare/kling-4-0-vs-magi-2
-Veo 3.1,video,Photorealistic establishing shots; natural lighting; synced environmental audio,16:9;9:16,Native audio,Image-to-Video & Text-to-Video,https://storyqz.com/compare/gemini-omni-vs-veo-3-1
-Gemini Omni Video,video,Multimodal reference-guided storytelling; tight prompt adherence,16:9;9:16,Native audio,Multimodal Reference-to-Video,https://storyqz.com/ai-models/gemini-omni-video
-Grok Imagine,video_and_image,Fast concept iteration; stylized sci-fi and surreal social hooks,9:16;16:9,Timeline dubbing,Text-to-Video & Image-to-Video,https://storyqz.com/ai-models/grok-imagine
-Wan 2.7,video,Cost-efficient B-roll; atmospheric transitions; stylized drama scenes,16:9;9:16,Timeline dubbing,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models
-HappyHorse 1.1,video,Stylized anime character motion; punchy short-form comedy cuts,9:16;16:9,Timeline dubbing,Image-to-Video & Text-to-Video,https://storyqz.com/ai-models/happyhorse-1-1
-Nano Banana 3,image,1K-8K keyframes; 14-image character and product lock; 14 ratios incl. 8:1/1:8 strips; surgical edits,1:1;9:16;16:9;21:9;8:1;1:8,N/A,14-Ref Keyframes & 8K Editing,https://storyqz.com/ai-models/nano-banana-3
-Nano Banana 3 Layer Decomposition,image_tool,Single-pass split into clean inpainted background plus transparent RGBA PNG layers (1K-8K),Source ratio,N/A,Transparent PNG Layer Splitting,https://storyqz.com/ai-models/nano-banana-3-layer-decomposition
-Nano Banana 2.1,image,Consistent character turnaround sheets; crisp keyframe stills,9:16;16:9;1:1,N/A,Character Lock & Keyframes,https://storyqz.com/ai-models/nano-banana-2-1
-Seedream 5.5,image,Editorial portrait keyframes; dramatic posters; clean typography,9:16;16:9;3:4,N/A,Hero Keyframes & Posters,https://storyqz.com/ai-models/seedream-5-5
-GPT Image 2,image,Strict multi-object layout; readable signs and product packaging,1:1;9:16;16:9,N/A,Props & Commercial Keyframes,https://storyqz.com/ai-models/gpt-image-2
-Qwen Image 3.0,image,Bilingual EN/ZH poster text; high-detail anime and stylized stills,9:16;16:9;3:4,N/A,Anime & Bilingual Posters,https://storyqz.com/ai-models/qwen-image-3-0
+model_name,maker,category,max_duration_s,max_resolution,max_ref_images,max_ref_videos,native_audio,best_short_drama_roles,reference_url
+PixVerse V7,PixVerse,video,60,2K,30,5,Toggleable (0 surcharge),60s single-pass scenes; native 2K Ultra HD; 40 multimodal refs; 0-surcharge ref videos on Low-cost,https://storyqz.com/ai-models/pixverse-v7
+Kling 4.5 Preview,Kuaishou,video,45,1080p,2,0,Always on (0 surcharge),45s continuous scenes; 480p Draft to 1080p Final (73% draft savings); strict First+Last Frame,https://storyqz.com/ai-models/kling-4-5-preview
+Muse Video 2.0,Meta,video,30,720p,10,0,Always on (0 surcharge),3 credits/sec ($0.015/s) volume king; 30s for 90 cr; two free 5s clips on 30 sign-up credits,https://storyqz.com/ai-models/muse-video-2
+HappyWan (Wan 4.0),Alibaba,video,45,1080p,50,10,Included (0 surcharge),45s single-pass takes; 70 total multimodal refs (50 img + 10 vid + 10 aud); 47% Off 720p channel,https://storyqz.com/ai-models/happywan
+MAGI-2,Sand AI,video,30,1080p,10,5,Toggleable (0 surcharge),Fixed 1080p cinematic narrative continuity; dramatic lighting; synced dialogue and SFX,https://storyqz.com/ai-models/magi-2
+Seedance 2.5,ByteDance,video,30,1080p,30,10,Supported,Vertical 9:16 micro-drama pacing; 30-image cast lock; multi-subject choreography,https://storyqz.com/ai-models/seedance-2-5
+Kling 4.0,Kuaishou,video,30,1080p,10,5,Toggleable,Action physics; cloth and water dynamics; multi-reference shots (when 4.5 Preview omits multi-ref),https://storyqz.com/ai-models/kling-4-0
+Gemini Omni Video,Google,video,15,4K,10,5,Native audio,4K reference-guided generation; video editing and clip extension,https://storyqz.com/ai-models/gemini-omni-video
+Grok Imagine Video,xAI,video_and_image,30,720p,7,0,Native audio,Fast concept iteration; stylized sci-fi and punchy social hooks,https://storyqz.com/ai-models/grok-imagine
+Wan 3.0,Alibaba,video,15,1080p,5,0,Supported,Cost-efficient B-roll; atmospheric transitions; stylized drama scenes,https://storyqz.com/ai-models/wan-3-0
+HappyHorse 1.1,Alibaba,video,15,1080p,5,0,Supported,Stylized anime character motion; punchy short-form comedy cuts,https://storyqz.com/ai-models/happyhorse-1-1
+MiniMax H3,MiniMax,video,15,2K,9,0,Timeline dubbing,Crisp 2K multi-image reference clips,https://storyqz.com/ai-models/minimax-h3
+Nano Banana 3,Google,image,0,8K (66.6 MP),14,0,N/A,1K-8K (5 cr / $0.025 for 8K); 14 free refs; 14 ratios incl. 8:1 strips; 0.56% pixel-drift surgical edits,https://storyqz.com/ai-models/nano-banana-3
+Nano Banana 3 Layer Decomposition,Google,image_tool,0,8K,1,0,N/A,Single-pass split into clean inpainted background plus transparent RGBA PNG layers,https://storyqz.com/ai-models/nano-banana-3-layer-decomposition
+GPT Image 2.6,OpenAI,image,0,4K,10,0,N/A,Strict multi-object layout; readable signs and product packaging,https://storyqz.com/ai-models/gpt-image-2-6
+Midjourney V8.1,Midjourney,image,0,4K,4,0,N/A,Painterly lighting; stylized concept art and cinema posters,https://storyqz.com/ai-models/midjourney-v8-1
+Seedream 5.5,ByteDance,image,0,2K,10,0,N/A,Editorial portrait keyframes; dramatic posters; clean typography,https://storyqz.com/ai-models/seedream-5-5
+Qwen Image 3.0,Alibaba,image,0,2K,4,0,N/A,Bilingual EN/ZH poster text; high-detail anime keyframes,https://storyqz.com/ai-models/qwen-image-3-0
+Doubao-Seed-Audio-1.5,ByteDance,audio,360,Audio,1,1,Native speech+SFX+score,6-min multi-voice audio dramas (36 cr/min); 30-lang video dubbing (143 cr/min / ~$0.72/min); 6-stem split,https://storyqz.com/ai-models/seed-audio-1-5
