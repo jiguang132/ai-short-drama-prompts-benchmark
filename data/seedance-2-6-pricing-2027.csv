@@ -1,0 +1,12 @@
+model,channel,resolution,codec,credits_4s,credits_5s,credits_10s,credits_30s,credits_10s_plus_5s_ref,credits_30s_plus_5s_ref,usd_5s_pack,ref_limits,audio_only_ref
+Seedance 2.6 Flash,Low-cost 480p,480p,H.264,40,50,100,300,93,216,0.25,"10 img / 5 vid / 5 aud",true
+Seedance 2.6 Flash,Full-power 20% Off,720p,H.264,61,76,152,455,146,340,0.38,"10 img / 5 vid / 5 aud",true
+Seedance 2.6 Flash,Full-power 20% Off,1080p,10-bit H.265,131,163,326,978,292,680,0.82,"10 img / 5 vid / 5 aud",true
+Seedance 2.6 Flash,Backup Channel,720p,H.264,82,102,204,610,182,424,0.51,"10 img / 5 vid / 5 aud",true
+Seedance 2.6 Flash,Backup Channel,1080p,10-bit H.265,164,205,409,1225,365,851,1.03,"10 img / 5 vid / 5 aud",true
+Seedance 2.6,Full-power 35% Off,720p,H.264,163,203,406,1218,365,850,1.02,"30 img / 10 vid / 10 aud",true
+Seedance 2.6,Full-power 35% Off,1080p,10-bit H.265,402,502,1003,3009,900,2100,2.51,"30 img / 10 vid / 10 aud",true
+Seedance 2.6,Full-power 35% Off,4K,10-bit H.265,646,808,1615,4843,1483,3460,4.04,"30 img / 10 vid / 10 aud",true
+Seedance 2.6,Backup Channel,720p,H.264,253,316,632,1896,567,1323,1.58,"30 img / 10 vid / 10 aud",true
+Seedance 2.6,Backup Channel,1080p,10-bit H.265,623,778,1556,4666,1404,3275,3.89,"30 img / 10 vid / 10 aud",true
+Seedance 2.6,Backup Channel,4K,10-bit H.265,1011,1264,2528,7582,2333,5444,6.32,"30 img / 10 vid / 10 aud",true
